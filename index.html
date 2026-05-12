@@ -1,0 +1,32 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="css/estilo.css">
+    <script src="javascript/script.js" defer></script>
+    <title>Gerador de Imagem</title>
+</head>
+<body>
+    <main class="container">
+        <div class="caixa">
+           <div class="caixa-posicionamento" >
+
+               <img src="image/template.png" alt="Logo do Gerador de Imagem" 
+               class="template-image">
+               
+                <div class="preview" id="previewContainer"></div>
+
+                <div class="remover-imagem" id="removerImagem">X</div>
+               
+                <input type="file" id="fileInput" accept="image/*" >
+
+
+            </div>
+            <button  id="gerarBtn" disabled >Gerar Imagem</button>
+            
+            <canvas id="canvas"  style="display: none;"></canvas>
+        </div>
+    </main>
+</body>
+</html>
