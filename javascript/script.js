@@ -35,7 +35,7 @@ fileInput.addEventListener("change", (event) => {
     gerarBtn.disabled = false;
     removerImagemBtn.style.display = 'flex';
 
-
+ 
     previewContainer.innerHTML = '';
 
 
@@ -57,7 +57,8 @@ removerImagemBtn.addEventListener('click', () => {
 
     gerarBtn.disabled = true;
 
-    previewContainer.innerHTML = '';
+    previewContainer.innerHTML = `<p class="selecione">Clique aqui para adicionar sua foto  
+    </p>`
 
     fileInput.value = '';
 
