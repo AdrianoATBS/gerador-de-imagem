@@ -59,8 +59,10 @@ removerImagemBtn.addEventListener('click', () => {
 
     previewContainer.innerHTML = `
     <p class="selecione">
-        Clique aqui para adicionar sua foto
-    </p>`
+        Toque para adicionar foto do atleta
+    </p>
+    
+    `
 
     fileInput.value = '';
 
