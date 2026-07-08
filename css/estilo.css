@@ -82,17 +82,7 @@ body{
     pointer-events: none;
     
 }
-.selecione-foto{
-    position: absolute;
-    top: 58%;
-    left: 50%;
-    transform: translate(-50%, -50%);
-    color: white;
-    font-size: 12px;
-    text-align: center;
-    z-index: 1;
-    pointer-events: none;
-}
+
 
 .template-image{
     width: 100%;
