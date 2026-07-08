@@ -57,7 +57,9 @@ removerImagemBtn.addEventListener('click', () => {
 
     gerarBtn.disabled = true;
 
-    previewContainer.innerHTML = `<p class="selecione">Clique aqui para adicionar sua foto  
+    previewContainer.innerHTML = `
+    <p class="selecione">
+        Clique aqui para adicionar sua foto
     </p>`
 
     fileInput.value = '';
